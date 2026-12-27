@@ -1,7 +1,7 @@
 ---
 layout: cover
 hideInToc: false
-background: /office/images/oldman.svg
+background: /office/images/romano.jpg
 level: 1
 title: Sistemi digitali
 

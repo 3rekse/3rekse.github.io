@@ -6,7 +6,8 @@ level: 1
 title: LAB Elettronica & Meccatronica
 ---
 
-## Tecnico delle Automationi
+<!-- markdownlint-disable-next-line MD033 -->
+## <a href="https://audiohit.vercel.app/canzone/Binary-Town" target="_blank" rel="noopener noreferrer">🔊 Tecnico delle Automationi</a>
 
 <Toc columns="2" maxDepth="2" minDepth="2" mode="next" />
 

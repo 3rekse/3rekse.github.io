@@ -12,6 +12,8 @@ info: |
 # Transition
 transition: slide-left
 # Page Title
+# Icona della scheda del browser
+favicon: /favicon.png
 title: The omarillo factory
 # Entry point for all of the actual pages
 # src: ./pages/_office.md
