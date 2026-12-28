@@ -17,7 +17,9 @@ Se l'anno corrente è il 2025:
 
 Quindi, il linguaggio C ha 53 anni nel 2025.
 
-[Ma iniziamo con l'Omarillo Logo](http://arcade.makecode.com/?lockedEditor=1#tutorial:https://github.com/3rekse/omarillo/README)
+[Ma iniziamo con l'Omarillo Logo](http://arcade.makecode.com/?lockedEditor=1#tutorial:https://github.com/3rekse/omarillogo/README)
+
+[ e tabella-griglia](https://tabella-griglia.vercel.app/)
 
 ---
 
